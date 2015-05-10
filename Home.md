@@ -3,3 +3,4 @@ Debugging machine generated parsers is a non-trivial task. Tools like YACC and A
 `PBug` is a Parser-generator language that aims to solve this problem. While it is designed to work with LL(1) and SLR parsers, the current implementation generates a top-down parser.
 
 Special thanks to Kathleen Fisher for her guidance and support.
+
